@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#073b2b">
+  <meta name="description" content="Contact and academic profiles of Elahe Zerafati, Medical Student.">
+  <title>Elahe Zerafati | Connect</title>
+  <style>
+    :root { --green:#073b2b; --green2:#0e513b; --gold:#c5a66a; --cream:#f6f0e5; --ink:#17251e; }
+    * { box-sizing:border-box; }
+    body {
+      margin:0; min-height:100vh; display:grid; place-items:center; padding:28px 16px;
+      color:var(--ink); background:linear-gradient(135deg,#e9e3d8,#faf8f3 55%,#e6e0d5);
+      font-family:Georgia,"Times New Roman",serif;
+    }
+    .card {
+      width:min(100%,470px); padding:34px 26px 26px; border:1px solid #d5c6a5;
+      border-radius:24px; background:var(--cream); box-shadow:0 18px 55px #14271c20;
+      position:relative; overflow:hidden;
+    }
+    .card:before,.card:after { content:""; position:absolute; width:150px; height:150px; border:2px solid var(--gold); border-radius:50%; opacity:.55; pointer-events:none; }
+    .card:before { top:-105px; right:-75px; }
+    .card:after { bottom:-115px; left:-90px; }
+    header { text-align:center; padding:4px 8px 25px; border-bottom:1px solid #c5a66a80; }
+    .mark { color:var(--gold); font-size:30px; line-height:1; margin-bottom:13px; }
+    h1 { margin:0; color:var(--green); font-size:clamp(28px,7vw,36px); font-weight:600; }
+    .role { margin:9px 0 0; color:#5b604f; font-style:italic; font-size:18px; }
+    .university { margin:7px 0 0; color:#77715f; font:12px/1.5 Arial,sans-serif; letter-spacing:.06em; }
+    .intro { text-align:center; margin:23px 0 18px; color:#536054; font-style:italic; }
+    .links { display:grid; gap:12px; }
+    .item { display:flex; align-items:center; gap:13px; padding:14px; border:1px solid #d9cfba; border-radius:15px; background:#fffdf8; }
+    .symbol { flex:0 0 40px; width:40px; height:40px; display:grid; place-items:center; border-radius:50%; background:var(--green); color:#f6f0e5; font:600 16px Arial,sans-serif; }
+    .info { min-width:0; flex:1; }
+    .label { display:block; margin-bottom:4px; color:var(--green); font:700 13px Arial,sans-serif; }
+    .value { display:block; color:#44483f; font:12px/1.45 Arial,sans-serif; overflow-wrap:anywhere; }
+    .actions { display:flex; flex-direction:column; gap:6px; }
+    a.action,button.action { border:0; border-radius:8px; padding:7px 10px; text-decoration:none; text-align:center; cursor:pointer; font:600 11px Arial,sans-serif; white-space:nowrap; }
+    a.action { color:#fff; background:var(--green2); }
+    button.action { color:var(--green); background:#e9dfca; }
+    footer { margin-top:23px; text-align:center; color:#7a735f; font:11px Arial,sans-serif; letter-spacing:.04em; }
+    .notice { margin-top:14px; text-align:center; color:#857d6b; font:10px/1.5 Arial,sans-serif; }
+    @media (max-width:380px) { .card{padding:27px 16px 22px}.item{gap:9px;padding:11px}.symbol{width:34px;height:34px;flex-basis:34px}.actions{gap:5px} }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <header>
+      <div class="mark">✦</div>
+      <h1>Elahe Zerafati</h1>
+      <p class="role">Medical Student</p>
+      <p class="university">TEHRAN UNIVERSITY OF MEDICAL SCIENCES</p>
+    </header>
+    <p class="intro">Connect with me</p>
+    <section class="links" aria-label="Contact links">
+      <div class="item">
+        <div class="symbol" aria-hidden="true">✉</div>
+        <div class="info"><span class="label">Email</span><span class="value">elahezerafati@gmail.com</span></div>
+        <div class="actions">
+          <a class="action" href="mailto:elahezerafati@gmail.com">Open</a>
+          <button class="action" type="button" data-copy="elahezerafati@gmail.com">Copy</button>
+        </div>
+      </div>
+      <div class="item">
+        <div class="symbol" aria-hidden="true">in</div>
+        <div class="info"><span class="label">LinkedIn</span><span class="value">linkedin.com/in/elahe-zerafati-514a09417</span></div>
+        <div class="actions">
+          <a class="action" href="https://www.linkedin.com/in/elahe-zerafati-514a09417?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer">Open</a>
+          <button class="action" type="button" data-copy="https://www.linkedin.com/in/elahe-zerafati-514a09417?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android">Copy</button>
+        </div>
+      </div>
+      <div class="item">
+        <div class="symbol" aria-hidden="true">iD</div>
+        <div class="info"><span class="label">ORCID</span><span class="value">0009-0005-8184-1075</span></div>
+        <div class="actions">
+          <a class="action" href="https://orcid.org/0009-0005-8184-1075" target="_blank" rel="noopener noreferrer">Open</a>
+          <button class="action" type="button" data-copy="https://orcid.org/0009-0005-8184-1075">Copy</button>
+        </div>
+      </div>
+    </section>
+    <footer>RESEARCH · CONNECT · COLLABORATE</footer>
+    <p class="notice" id="status" aria-live="polite">Select Open to visit a profile, or Copy to copy its address.</p>
+  </main>
+  <script>
+    document.querySelectorAll("[data-copy]").forEach((button) => {
+      button.addEventListener("click", async () => {
+        const value = button.getAttribute("data-copy").replaceAll("&amp;", "&");
+        const status = document.getElementById("status");
+        try {
+          await navigator.clipboard.writeText(value);
+          status.textContent = "Copied to clipboard.";
+        } catch {
+          status.textContent = "Copy is unavailable in this browser. You can select the address and copy it manually.";
+        }
+      });
+    });
+  </script>
+</body>
+</html>
